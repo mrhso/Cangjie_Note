@@ -1,27 +1,26 @@
-# 為照顧某些人士的感受，本文檔已加密處理！
-## +cSFldVFsXw8-
-+maxiyU4AUAuTGA-
+## 無敵公式
+馬拉一個錘
 
-+UAmYIU4NUfqTLw-
+倉頡不出錯
 
-+W4dbmXEhZXViSw-
+宇宙無敵手
 
-+j85nZWWwTgBmJQ-
+迎来新一春
 
-## +UAmYIZAxUgpSdXrLToY-
-+ZKWVi4/3lyeJi3cfdvg-
+## 倉頡週刊創立了
+撥開迷霧見真相
 
-+maxiyU4AkxhxIYZVhc8-
+馬拉一錘無處藏
 
-+cSFldVFsXw+bJ3sRinE-
+無敵公式鬧笑話
 
-+U8hTu5oOUqtsiFl2WXY-
+又去騎劫沈奶奶
 
-## +cSFldVFsXw9OzXE2lwCJgYuaf44-
-+cSFldVwPThF05g-
+## 無敵公式仍然需要讚美
+無敵小丑瓦
 
-+jfNVSo3zVUqN8w-
+跳啊跳啊跳
 
-+dnxmDmfQUWxfDw-
+發明某公式
 
-+U+9O5YtJcSGKpA-
+可以證無誤

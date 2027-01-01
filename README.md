@@ -1,4 +1,3 @@
-# 警告：嚴禁擅自將此項目內含資料盜到別處！
 # Cangjie_Note
 [简化字版说明](https://github.com/mrhso/Cangjie_Note/blob/master/README-hans.md)
 
@@ -46,8 +45,4 @@
 - [GitHub](https://github.com/mrhso/Cangjie_Note)
 - [GitLab](https://gitlab.com/mrhso/Cangjie_Note)
 - [碼雲](https://gitee.com/mrhso/Cangjie_Note)
-- [Bitbucket](https://bitbucket.org/mrhso/cangjie_note)
 - [Visual Studio Team Services](https://mrhso.visualstudio.com/Cangjie_Note)
-
-## 友情連接
-- [E 某靈堂](https://mrhso.github.io/IshisashiWebsite/%E5%8A%B2%E7%88%86%E6%B7%8B%E5%A0%82/Ejsoon/)

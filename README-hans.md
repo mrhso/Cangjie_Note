@@ -1,4 +1,3 @@
-# 警告：严禁擅自将此项目内含资料盗到别处！
 # Cangjie_Note
 [傳統漢字版說明](https://github.com/mrhso/Cangjie_Note/blob/master/README.md)
 
@@ -46,8 +45,4 @@
 - [GitHub](https://github.com/mrhso/Cangjie_Note)
 - [GitLab](https://gitlab.com/mrhso/Cangjie_Note)
 - [码云](https://gitee.com/mrhso/Cangjie_Note)
-- [Bitbucket](https://bitbucket.org/mrhso/cangjie_note)
 - [Visual Studio Team Services](https://mrhso.visualstudio.com/Cangjie_Note)
-
-## 友情连接
-- [E 某灵堂](https://mrhso.github.io/IshisashiWebsite/%E5%8A%B2%E7%88%86%E6%B7%8B%E5%A0%82/Ejsoon/)

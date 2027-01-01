@@ -1,58 +1,57 @@
-# 為照顧某些人士的感受，本文檔已加密處理！
-- +VyiQGVALVU+YTE4K/wxQCZghdvhr1FF2TtaPOFFlbNX/DGYvii2KCF+XZwBZfXaE-
+- 在這個問題上，倉頡相比其他輸入法，是設計得最好的
 
-  +mZZOjI6rTgn/DFwxgP2YBlIpfWZOA4QsW1d96Hi8-
+  首二身三，就能順利給七萬字編碼
 
-- +TpR7RootighnCVVPmEz/DHV2Uh1iEU4Aj0mRLXi8/wxfiIIIWW4-
+- 五筆設計有問題，當初我一轉鄭碼，很興奮
 
-- +ZeJxNmcJTrqLG5bFUAmTL4qkMAxfiFkaMA3/DHIyTlxiEXP+Vyhd8n2TVU9Ul15+ayH/DJD9bJJnCU66Vt57VDAMky9XKFTqiOEwDf8MTzyAAZ8giYuMk1SB-
+- 既然有人講雅倉錯誤「很多」，爲乜我現在已經問咗幾次，都沒有人回答「錯在哪裡」，似老鼠見貓咁
 
-- +Tg2QTmIRZi9ODWcDU7tP7ooClsVQCXaE/wxiEVPqZi93C3cL-
+- 不過我是不會去修訂雅倉的，我只是看看
 
-_[Ishisashi](https://github.com/mrhso) +ijv/GnV2ZkI- E +Z9B2hFQNckdmLzAM-ejpriv-+dnxz/pbFUAmTL4qkist2fGIRMA3/DFPviYs- E +Z9Bd8n2TYhBwunfbdv6WxlQImtROhjAC-_
+_[Ishisashi](https://github.com/mrhso) 註：當時 E 某的名片是「ejpriv-發現雅倉錯誤請發我」，可見 E 某已經成為矛盾集合體了。_
 
-- +kBlQC04mTg1OAFuakGl1KGW8MAxR/TANW1f/DFbgcjJR/U5LUfVOS1MFVw3/DE4mTg1OAFuaVyhOW04LgG9OS1+MMAJoOWTaMAxOulARXA1vIltXdoSKjXflMA3/DGl1ZwlT74D9Zi9R9VFIUwVXDf8MTltRjU4LgG8wAg-
+- 這個並不一定適用於「函」字，因爲函之凵之包圍，並不一定在乛下聯之後。根據「人們對漢字的認知」，極有可能是凵先包圍，乛再下聯。
 
-- +Tg1lOU4NiNxmL1bgcjJh9jAClsVQCWYvlsVQCf8MYhFmL2IR/wxiEU4NcjKWxVAJTuOKAP8MTl9ODXIylsVQCXaEky+KpIygjKwwAmIRU+pmL09ccjKWxVAJUW1edHaEdShiNv8MXA2WxVAJdoSTL3i8YR9SMFl9WUf/DFDFa2SADF3yMAI-
+- 不改不補是因爲懶。雅倉是雅倉，我是我，我不爲雅倉代言，也不爲雅倉的錯誤負責。我只是作爲雅倉六年的用戶，對雅倉的錯碼感到好奇，僅此而已。
 
-- +W5hluVPqZwlOlE7j/wxOCU7jdoRbmGW5Tg1ZgoqqXDFmL5bFUAk-
+- 官方只有五代，三代的官方不如說就是雅倉
 
-- +VuByMpbFhk5mL04WdUxOlHZ+Xzf/DFlHZGlmL1PwcGN35VQNTwFpbQ-
+- 因爲雅虎是世界五百強，奇摩是台灣知名企業
 
-  +dvhr1GW8MAxQC066MA2ADIoA-
+  相比於「個人」而言
 
-- +YhFd8n2TdSgwDE5fU+9O5YqqMA2QGXoufelUjHaEip5sI4lvYlhOhv8MTg1jpVPXjOqKYlSMYxFSOg-
+- 我已經用「也可以說」這種緩和的語氣襯托了，不接受質詢和挑刺
 
-- +ZelXKA-2002+XnSEvGqiXfJ9k3gUiP1iEFKf/wyADGcxiqpl6U4Ne6FQCZghjzhRZWzV/wyKqmYOa9Q-2002+kIRm9GXpX4hZGv8MTzCKCA-1992+XnROS1+MTg1RjXuhToY-
+- 早在2002年蒼檢已經研製成功，而朱說早不管倉頡輸入法，說明比2002還更早很多，估計1992年之後不再管了
 
-- +TtZQEZAZaiOKqopxX4hskmEPYB0wAk7lYxFSOnIyagIwAk8wighmL05LUk1hi1xIkE7/DGJATuVz/lcoX4hcCGzoZbyKnooAYoBd5zAC-
+- 他們這樣說話很沒意思。以挑刺爲樂。估計是之前憋屈過，所以現在很專注於語言技巧。
 
-  +XnhZfWIRlYtOhlALitZYxzAC-
+  幸好我開了個論壇。
 
-_[Ishisashi](https://github.com/mrhso) +ijv/Gk4Nky//DIHqVjJbjH+OMAI-_
+_[Ishisashi](https://github.com/mrhso) 註：不錯，自嘲完美。_
 
-- +UAlRbXUxZbxRaHoLkP1XKFknlniVi3Z8/wxnCU4NXBFZJ5Z4dR9Tw4IH/wxiQE7lTrpsEV5jeyaGX05fZHuQMlF2UAmYIVtXaDlTu06G-
+- 倉六由於全程都在大陸開發，有不少大陸生參與，所以人民幣符號也摻進其倉頡字根去了
 
-- +UXZb5lcwdANOS2JATuVnCXjBaXX/DGYvVuBwulcwTgtmL2cJenpfw1xk/wxT707lT09Oug-
+- 其實地球之所以有磁極，是因為地下是有空心層，可以住人
 
-_[Ishisashi](https://github.com/mrhso) +ijv/Gg-E +Z9BgUGAVXfJ9k2ySZwmQj48vToYwAg-_
+_[Ishisashi](https://github.com/mrhso) 註：E 某恐怕已經沒有邏輯了。_
 
-- +VS9OAE4AUAuYWGEPVyh0BorWTgpcDWKXdoT/DFwxZi9oPHTmYslOhjACTtZOX1+IZg52ff8MU+pnCV+edAaK1k4KmcFQEmIR/wxiEWJNZwN3H2tjdoRcSGcNMAJPRmYvTtZfjJdiW+t2hGWHeuD/DE4Jitb/DHEhZXVRbF8P/wyQo5D9Tg1mL5BTdAYwAoirYhFj7Xp/TktfjP8MkKN7SWW8Zi9XKIsbdAaQGWW5l2JZMWVXTob/DIAMThRfiJbjdwswAk5LX4xcMWySZwlOulGNgP1ZIFQMYhFXKHQGitZOCmcJTvtPVXaEci2K1k6G/wxsNF5zXe6N3VkqkGAwAg-
+- 唯一一個願意在理論上對抗的，就是格瓦拉了。他也很明白，只有從理論上駁倒我，我才會真正的屈服。但是他後面寫的文章，三論，無敵公式，那都不是道理。被我揭穿之後，那等於是在講理這方面失敗了，而且很難看。之後就沒有人再能夠同我在理論上有任何的爭論了，水平差距太遠。
 
-- +MApQCZghkDFSCjALZwNYBWMBMAxQs5BeVYRhD/8MY9BmB1TBX7f/DG4pZpZOul/D/wxlTY/wkFN0BjANdoR0Bl/1/wx+fH6MUnWPpk4LU7v/DHC6WSdbtpABU7v/CFAJmCF5PlNAUWf/CVUvTgCLG3QGdoQwAWtjl2J2hE/hYG8wAg-
+- 《倉頡週刊》會堅持「傳遞善意，提昇品德，温暖人心，敍述道理」的理念，繼續創辦下去，為大家送去（倉頡社區內）唯一講理的、正面的信息。
 
-- +ZwlOAE6bW1dfYn1QactSJGW3/wyXAImBTgBOm1IdfRp2hFtXbpB0Bonj-
+- 有一些字形結構判斷，需要一些初級的字源理解
 
-  +WYJT3/8MTguXYnaEU8hmL5a7Ykv/DGMBhFdOAGg5aM3/DGJATuVmL3b4kCN2hA-
+  如叟，下面的又是隻手，持著一根棍，所以是相連的
 
-- +cSGHZnxz-very good+/wE-
+- 無蝦米very good！
 
-_+VDNT714G/xpZfVPvYBUgJiAmTg2JgXz+fo9iEVPvTuVVzv8f-_
+_吳可帆：好可怕……不要糾纏我可以嗎？_
 
-- +TpT/DGViZbxieYpVTtZOulSMgepiEWJ5ilU-
+- 五，敢於批評他人和自我批評
 
-_[Ishisashi](https://github.com/mrhso) +ijv/Gg-E +Z9BoOWcsXDFskmcJkBl6Lny+eV4wAg-_
+_[Ishisashi](https://github.com/mrhso) 註：E 某根本就沒有這種精神。_
 
-- +YhFfiGDzVt5SMGIRdoQwDFOfeT5XGDAN/wxPRmYvc/5XKFAJmCF5PlNAiKtOAH+kbDRec04NmtiQU1+3Tg2a2HaETrplLFIwToZ7oXQGawr/DJAZTptOuk4NixuQU3QG/wxT6mHCTgBQC1LBdoRcAXmBTrr/DIsbUfpPhnaEiY9SR1PIkP1mL5MvdoT/DHUagfNmL158ehpT73sRdoQwAg-
+- 我很想回到我的「原社團」，但是現在倉頡社區被一群水平不高道德不高的人攬到了管理權，這些人不講道理，只懂一個勁的封禁人，講出來的規則又都是錯的，甚至是幼稚可笑的。
 
-_[+gAFpSg-](https://github.com/Arthurmcarthur)+ijv/GpBTX7dODZrY/whjB5qCTtZOullzUT+Iq1Q0TqZR4V86WXh2hIHqXfE-_
+_[老楊](https://github.com/Arthurmcarthur)註：道德不高（指骂他人女儿被吴亦凡强奸的自己_
